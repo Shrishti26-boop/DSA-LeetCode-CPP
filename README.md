@@ -653,6 +653,7 @@
 | [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1971-find-if-path-exists-in-graph) |
 | [3310-remove-methods-from-project](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
