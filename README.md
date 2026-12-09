@@ -431,6 +431,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0130-surrounded-regions) |
+| [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1971-find-if-path-exists-in-graph) |
@@ -567,6 +568,7 @@
 | [0513-find-bottom-left-tree-value](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0543-diameter-of-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0733-flood-fill](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0841-keys-and-rooms) |
@@ -629,6 +631,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0199-binary-tree-right-side-view) |
 | [0513-find-bottom-left-tree-value](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0515-find-largest-value-in-each-tree-row) |
+| [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0733-flood-fill](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0841-keys-and-rooms) |
@@ -647,6 +650,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1971-find-if-path-exists-in-graph) |
