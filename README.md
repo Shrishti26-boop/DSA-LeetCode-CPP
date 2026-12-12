@@ -34,6 +34,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0628-maximum-product-of-three-numbers) |
 | [0704-binary-search](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0704-binary-search) |
+| [0710-random-pick-with-blacklist](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0710-random-pick-with-blacklist) |
 | [0733-flood-fill](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0733-flood-fill) |
 | [0746-min-cost-climbing-stairs](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0746-min-cost-climbing-stairs) |
 | [0835-image-overlap](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0835-image-overlap) |
@@ -176,6 +177,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0142-linked-list-cycle-ii) |
 | [0347-top-k-frequent-elements](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0347-top-k-frequent-elements) |
 | [0491-non-decreasing-subsequences](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0491-non-decreasing-subsequences) |
+| [0710-random-pick-with-blacklist](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0710-random-pick-with-blacklist) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1096-brace-expansion-ii) |
@@ -226,6 +228,7 @@
 | [0475-heaters](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0475-heaters) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0704-binary-search) |
+| [0710-random-pick-with-blacklist](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0710-random-pick-with-blacklist) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1004-max-consecutive-ones-iii) |
 | [1201-ugly-number-iii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -253,6 +256,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0628-maximum-product-of-three-numbers) |
+| [0710-random-pick-with-blacklist](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0710-random-pick-with-blacklist) |
 | [0836-rectangle-overlap](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1201-ugly-number-iii) |
@@ -364,6 +368,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0475-heaters](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0475-heaters) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0628-maximum-product-of-three-numbers) |
+| [0710-random-pick-with-blacklist](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0710-random-pick-with-blacklist) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1096-brace-expansion-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1202-smallest-string-with-swaps) |
@@ -806,4 +811,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2301-match-substring-after-replacement) |
+## Randomized
+|  |
+| ------- |
+| [0710-random-pick-with-blacklist](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0710-random-pick-with-blacklist) |
 <!---LeetCode Topics End-->
