@@ -456,6 +456,7 @@
 | [0832-flipping-an-image](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0832-flipping-an-image) |
 | [0962-maximum-width-ramp](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0962-maximum-width-ramp) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -541,6 +542,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0025-reverse-nodes-in-k-group) |
 | [0142-linked-list-cycle-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0142-linked-list-cycle-ii) |
 | [0147-insertion-sort-list](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0147-insertion-sort-list) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Floyd's Cycle Finding Algorithm
 |  |
