@@ -153,6 +153,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2301-match-substring-after-replacement](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2301-match-substring-after-replacement) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -458,6 +459,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3983-subsequence-after-one-replacement](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3983-subsequence-after-one-replacement) |
@@ -483,6 +485,7 @@
 | [1903-largest-odd-number-in-string](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1903-largest-odd-number-in-string) |
 | [2029-stone-game-ix](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2029-stone-game-ix) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -778,6 +781,7 @@
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2193-minimum-number-of-moves-to-make-palindrome) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Memoization
 |  |
