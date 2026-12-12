@@ -41,6 +41,7 @@
 | [0832-flipping-an-image](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0877-stone-game) |
+| [0962-maximum-width-ramp](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0962-maximum-width-ramp) |
 | [0994-rotting-oranges](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -107,6 +108,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0962-maximum-width-ramp](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0962-maximum-width-ramp) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1096-brace-expansion-ii) |
@@ -118,6 +120,7 @@
 |  |
 | ------- |
 | [0503-next-greater-element-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0503-next-greater-element-ii) |
+| [0962-maximum-width-ramp](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0962-maximum-width-ramp) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## String
@@ -451,6 +454,7 @@
 | [0344-reverse-string](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0344-reverse-string) |
 | [0475-heaters](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0475-heaters) |
 | [0832-flipping-an-image](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0832-flipping-an-image) |
+| [0962-maximum-width-ramp](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0962-maximum-width-ramp) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
