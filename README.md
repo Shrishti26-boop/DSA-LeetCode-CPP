@@ -36,6 +36,7 @@
 | [0704-binary-search](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0704-binary-search) |
 | [0710-random-pick-with-blacklist](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0710-random-pick-with-blacklist) |
 | [0733-flood-fill](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0733-flood-fill) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0746-min-cost-climbing-stairs) |
 | [0835-image-overlap](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0877-stone-game) |
@@ -229,6 +230,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0704-binary-search) |
 | [0710-random-pick-with-blacklist](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0710-random-pick-with-blacklist) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1004-max-consecutive-ones-iii) |
 | [1201-ugly-number-iii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1385-find-the-distance-value-between-two-arrays) |
