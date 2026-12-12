@@ -38,6 +38,7 @@
 | [0733-flood-fill](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0733-flood-fill) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0746-min-cost-climbing-stairs) |
+| [0832-flipping-an-image](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0877-stone-game) |
 | [0994-rotting-oranges](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0994-rotting-oranges) |
@@ -308,6 +309,7 @@
 | [0079-word-search](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0130-surrounded-regions) |
 | [0733-flood-fill](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0733-flood-fill) |
+| [0832-flipping-an-image](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1254-number-of-closed-islands) |
@@ -318,6 +320,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0832-flipping-an-image) |
 | [1260-shift-2d-grid](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1260-shift-2d-grid) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2295-replace-elements-in-an-array) |
@@ -357,6 +360,7 @@
 | [0090-subsets-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0090-subsets-ii) |
 | [0491-non-decreasing-subsequences](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0491-non-decreasing-subsequences) |
 | [0784-letter-case-permutation](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0784-letter-case-permutation) |
+| [0832-flipping-an-image](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0832-flipping-an-image) |
 | [1386-cinema-seat-allocation](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1386-cinema-seat-allocation) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -446,6 +450,7 @@
 | [0295-find-median-from-data-stream](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0295-find-median-from-data-stream) |
 | [0344-reverse-string](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0344-reverse-string) |
 | [0475-heaters](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0475-heaters) |
+| [0832-flipping-an-image](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0832-flipping-an-image) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
