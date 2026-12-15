@@ -605,6 +605,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0199-binary-tree-right-side-view) |
+| [0207-course-schedule](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0207-course-schedule) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
@@ -672,6 +673,7 @@
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0130-surrounded-regions](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0199-binary-tree-right-side-view) |
+| [0207-course-schedule](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0207-course-schedule) |
 | [0513-find-bottom-left-tree-value](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0513-find-bottom-left-tree-value) |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
@@ -693,6 +695,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -827,10 +830,12 @@
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0207-course-schedule) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## String Matching
 |  |
