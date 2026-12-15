@@ -473,6 +473,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0785-is-graph-bipartite) |
 | [1202-smallest-string-with-swaps](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1971-find-if-path-exists-in-graph) |
@@ -616,6 +617,7 @@
 | [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0733-flood-fill](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0841-keys-and-rooms) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -681,6 +683,7 @@
 | [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0733-flood-fill](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0841-keys-and-rooms) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -700,6 +703,7 @@
 | [0207-course-schedule](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1791-find-center-of-star-graph) |
@@ -849,4 +853,12 @@
 |  |
 | ------- |
 | [0710-random-pick-with-blacklist](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0710-random-pick-with-blacklist) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
