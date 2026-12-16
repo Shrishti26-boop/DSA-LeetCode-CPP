@@ -91,6 +91,7 @@
 | [3731-find-missing-elements](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3903-smallest-stable-index-i) |
@@ -429,6 +430,7 @@
 | [3504-longest-palindrome-after-substring-concatenation-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3504-longest-palindrome-after-substring-concatenation-ii) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Backtracking
 |  |
