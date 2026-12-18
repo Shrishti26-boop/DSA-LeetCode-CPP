@@ -42,6 +42,7 @@
 | [0835-image-overlap](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0877-stone-game) |
 | [0962-maximum-width-ramp](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0962-maximum-width-ramp) |
+| [0990-satisfiability-of-equality-equations](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0990-satisfiability-of-equality-equations) |
 | [0994-rotting-oranges](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -146,6 +147,7 @@
 | [0856-score-of-parentheses](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0940-distinct-subsequences-ii) |
+| [0990-satisfiability-of-equality-equations](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0990-satisfiability-of-equality-equations) |
 | [1021-remove-outermost-parentheses](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -478,6 +480,7 @@
 | [0130-surrounded-regions](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0785-is-graph-bipartite) |
+| [0990-satisfiability-of-equality-equations](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0990-satisfiability-of-equality-equations) |
 | [1020-number-of-enclaves](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1254-number-of-closed-islands) |
@@ -712,6 +715,7 @@
 | [0547-number-of-provinces](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0841-keys-and-rooms) |
+| [0990-satisfiability-of-equality-equations](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0990-satisfiability-of-equality-equations) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/1971-find-if-path-exists-in-graph) |
