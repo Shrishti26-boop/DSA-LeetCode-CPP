@@ -266,6 +266,7 @@
 | ------- |
 | [0050-powx-n](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0319-bulb-switcher) |
 | [0400-nth-digit](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0400-nth-digit) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -872,4 +873,8 @@
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0785-is-graph-bipartite) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
