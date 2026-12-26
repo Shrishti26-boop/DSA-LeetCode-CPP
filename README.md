@@ -93,6 +93,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3903-smallest-stable-index-i) |
@@ -216,6 +217,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3842-toggle-light-bulbs) |
 ## Sliding Window
 |  |
 | ------- |
@@ -337,6 +339,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2295-replace-elements-in-an-array](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
@@ -403,6 +406,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3731-find-missing-elements](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Shrishti26-boop/DSA-LeetCode-CPP/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
